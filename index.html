@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هديتك</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+
+<section id="countdown">
+  <div class="year" id="year"></div>
+  <div class="latin">NEW YEAR</div>
+  <h1>العد التنازلي</h1>
+  <div id="timer"></div>
+  <p>الهدية هتتفتح اول ما تيجي الساعة 12 عشان بنوووتي هتكبر سنة🥹</p>
+</section>
+
+<section id="hello" hidden>
+  <div class="happy">Happy New Year</div>
+  <p class="gold name"></p>
+  <p>وعيد ميلاد سعيد</p>
+</section>
+
+<section id="mail" hidden>
+  <h1>إلى <span class="name"></span></h1>
+  <button id="envelope" aria-label="افتحي الظرف"><span class="flap"></span><span class="seal">✻</span></button>
+  <p>دوسي على الظرف</p>
+</section>
+
+<main id="gift" hidden>
+  <section>
+    <p class="gold">جواب</p>
+    <article class="letter"><span class="ribbon">🎀</span><h2 class="name"></h2><p id="letter"></p><h3 id="from"></h3></article>
+  </section>
+  <section>
+    <h1>ذكريات السنة</h1>
+    <div id="photos"></div>
+    <p>اسحبي وشوفي باقي الشهور</p>
+  </section>
+  <section>
+    <h1>أسباب بحبك عشانها</h1>
+    <div id="reasons"></div>
+  </section>
+  <section>
+    <h1>تورتتك</h1>
+    <p>اتمني أمنية واطفي الشموع</p>
+    <div id="candles"></div>
+    <div class="cake"></div>
+    <p id="wish" hidden></p>
+  </section>
+  <section>
+    <div class="latin">ONE LAST THING</div>
+    <h1 id="question"></h1>
+    <div class="buttons"><button id="yes">أكيد</button><button id="maybe">هفكر</button></div>
+    <p id="answer"></p>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
